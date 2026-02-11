@@ -1,0 +1,7 @@
+{
+  "name": "HCA London Healthcare Clone",
+  "description": "A high-end healthcare provider website featuring specialist search, hospital locations, treatment overviews, and an AI-powered health assistant using Gemini.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
